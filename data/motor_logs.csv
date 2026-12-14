@@ -1,0 +1,6 @@
+robot_id,motor_id,motor_name,temperature
+R001,M001,左腿电机,82
+R001,M002,右腿电机,55
+R001,M003,左臂电机,91
+R001,M004,右臂电机,65
+R001,M005,腰部电机,95
